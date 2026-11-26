@@ -1,0 +1,17 @@
+{
+  "app_name": "ALEXION NETWORK",
+  "package_name": "com.wifiboost.app",
+  "latest_version": "2.4.0",
+  "latest_version_code": 10,
+  "minimum_supported_version_code": 10,
+  "update_available": false,
+  "force_update": false,
+  "release_page": "https://github.com/holasoyyordi2/AlexionNetwork/releases/latest",
+  "apk_url": null,
+  "config_version": 1,
+  "announcements": [],
+  "maintenance": {
+    "enabled": false,
+    "message": ""
+  }
+}
