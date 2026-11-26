@@ -1,8 +1,8 @@
 {
   "app_name": "ALEXION NETWORK",
   "package_name": "com.wifiboost.app",
-  "latest_version": "2.4.3",
-  "latest_version_code": 13,
+  "latest_version": "2.4.4",
+  "latest_version_code": 14,
   "minimum_supported_version_code": 13,
   "update_available": false,
   "force_update": false,
@@ -10,7 +10,7 @@
   "apk_url": null,
   "config_version": 1,
   "announcements": [
-    "Centro de actualizaciones conectado a GitHub Releases."
+    "ALEXION 2.4.4 incorpora Router Intelligence: detección local de gateway, fabricante estimado por MAC y comprobación de puertos de administración."
   ],
   "maintenance": {
     "enabled": false,
