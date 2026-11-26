@@ -4,13 +4,13 @@
   "latest_version": "2.4.4",
   "latest_version_code": 14,
   "minimum_supported_version_code": 13,
-  "update_available": false,
+  "update_available": true,
   "force_update": false,
-  "release_page": "https://github.com/holasoyyordi2/AlexionNetwork/releases/latest",
-  "apk_url": null,
+  "release_page": "https://github.com/holasoyyordi2/AlexionNetwork/releases/tag/v2.4.4",
+  "apk_url": "https://github.com/holasoyyordi2/AlexionNetwork/releases/download/v2.4.4/app-release.apk",
   "config_version": 1,
   "announcements": [
-    "ALEXION 2.4.4 incorpora Router Intelligence: detección local de gateway, fabricante estimado por MAC y comprobación de puertos de administración."
+    "ALEXION NETWORK 2.4.4 ya está disponible: Router Intelligence y detección automática del router."
   ],
   "maintenance": {
     "enabled": false,
