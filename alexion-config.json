@@ -1,16 +1,16 @@
 {
   "app_name": "ALEXION NETWORK",
   "package_name": "com.wifiboost.app",
-  "latest_version": "2.4.4",
-  "latest_version_code": 14,
-  "minimum_supported_version_code": 13,
+  "latest_version": "2.4.5",
+  "latest_version_code": 15,
+  "minimum_supported_version_code": 14,
   "update_available": true,
   "force_update": false,
-  "release_page": "https://github.com/holasoyyordi2/AlexionNetwork/releases/tag/v2.4.4",
-  "apk_url": "https://github.com/holasoyyordi2/AlexionNetwork/releases/download/v2.4.4/app-release.apk",
+  "release_page": "https://github.com/holasoyyordi2/AlexionNetwork/releases/tag/v2.4.5",
+  "apk_url": "https://github.com/holasoyyordi2/AlexionNetwork/releases/download/v2.4.5/app-release.apk",
   "config_version": 1,
   "announcements": [
-    "ALEXION NETWORK 2.4.4 ya está disponible: Router Intelligence y detección automática del router."
+    "ALEXION NETWORK 2.4.5 ya está disponible: router 3D animado en la pantalla de Inicio."
   ],
   "maintenance": {
     "enabled": false,
